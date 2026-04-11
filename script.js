@@ -190,7 +190,7 @@ function initAttendanceTool() {
                 const attended = Number(match[1]);
                 const total = Number(match[2]);
 
-                if (!Number.isFinite(attended) || !Number.isFinite(total) || total === 0 || attended > total) {
+                if (!Number.isFinite(attended) || !Number.isFinite(total) || attended > total) {
                     invalidLines.push(index + 1);
                     return;
                 }
@@ -257,6 +257,15 @@ function initAttendanceTool() {
             sum.total += entry.total;
             return sum;
         }, { attended: 0, total: 0 });
+
+        if (totals.total === 0) {
+            renderPanel(attendanceResult, getPanel(
+                "No classes held yet",
+                "<p>Your total lectures amount to 0. Add some attendance where the total classes are greater than 0 to calculate percentages.</p>",
+                "warning"
+            ));
+            return;
+        }
 
         const currentSummary = getAttendanceSummary(totals.attended, totals.total);
         const projectedSummary = futureMisses

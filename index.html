@@ -7,7 +7,7 @@
     <meta name="description" content="Anish's portfolio – mechanical engineering student turned developer, building practical tools for students.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -30,7 +30,16 @@
     <header class="site-header">
         <div class="container">
             <nav class="nav-shell" aria-label="Primary">
-                <a href="#hero" class="brand"><span class="brand-mark"><i class="fa-solid fa-code"></i></span><span>anish.dev</span></a>
+                <a href="#hero" class="brand">
+                    <span class="brand-mark inline-svg">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="8" stroke-dasharray="14 10" stroke-linecap="round"/>
+                            <path d="M38 62 L50 38 L62 62" stroke="currentColor" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+                            <path d="M32 54 L68 54" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+                        </svg>
+                    </span>
+                    <span class="brand-text">anish<span class="accent-text" style="font-weight:900;">.dev</span></span>
+                </a>
                 <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
                 <div class="nav-links">
                     <a href="#projects">Projects</a>
@@ -52,8 +61,8 @@
             <div class="container hero-grid">
                 <article class="glass-card hero-copy reveal">
                     <span class="section-pill"><i class="fa-solid fa-bolt"></i> Developer · Problem Solver</span>
-                    <h1>I build practical tech that solves <span class="accent-text">real-world problems.</span></h1>
-                    <p>I'm Anish — a mechanical engineering student who taught himself to code. I build tools that make student life easier.</p>
+                    <h1>Mechanical Engineer by day.<br><span class="accent-text">Developer by night.</span></h1>
+                    <p>I build the tools I wish I had. Solving real-world problems through code, one project at a time.</p>
                     <div class="hero-actions">
                         <a class="btn btn-primary" href="#tools"><i class="fa-solid fa-wrench"></i> Try Student Tools</a>
                         <a class="btn btn-secondary" href="#projects"><i class="fa-solid fa-diagram-project"></i> See Projects</a>
@@ -142,23 +151,29 @@
                             <div class="avatar-bg">
                                 <svg viewBox="0 0 120 120" class="avatar-svg" xmlns="http://www.w3.org/2000/svg">
                                     <defs>
-                                        <radialGradient id="avBg" cx="50%" cy="35%"><stop offset="0%" stop-color="#1a1f35"/><stop offset="100%" stop-color="#0a0c10"/></radialGradient>
-                                        <filter id="glow"><feGaussianBlur stdDeviation="2" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                                        <linearGradient id="avGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#FF6B35" />
+                                            <stop offset="100%" stop-color="#00E5FF" />
+                                        </linearGradient>
+                                        <filter id="avGlow" x="-20%" y="-20%" width="140%" height="140%">
+                                            <feGaussianBlur stdDeviation="4" result="blur" />
+                                            <feMerge>
+                                                <feMergeNode in="blur" />
+                                                <feMergeNode in="SourceGraphic" />
+                                            </feMerge>
+                                        </filter>
                                     </defs>
-                                    <circle cx="60" cy="60" r="58" fill="url(#avBg)"/>
-                                    <path d="M25,115 Q25,80 60,72 Q95,80 95,115" fill="#151a28"/>
-                                    <path d="M33,68 Q33,26 60,18 Q87,26 87,68 Q78,54 60,50 Q42,54 33,68Z" fill="#1c2236"/>
-                                    <circle cx="60" cy="50" r="18" fill="#0f1320"/>
-                                    <rect x="46" y="45" width="11" height="8" rx="2" fill="none" stroke="#6C7AFF" stroke-width="1.6" filter="url(#glow)">
-                                        <animate attributeName="opacity" values=".7;1;.7" dur="2.5s" repeatCount="indefinite"/>
-                                    </rect>
-                                    <rect x="63" y="45" width="11" height="8" rx="2" fill="none" stroke="#6C7AFF" stroke-width="1.6" filter="url(#glow)">
-                                        <animate attributeName="opacity" values=".7;1;.7" dur="2.5s" repeatCount="indefinite"/>
-                                    </rect>
-                                    <line x1="57" y1="49" x2="63" y2="49" stroke="#6C7AFF" stroke-width="1.3" opacity=".5"/>
-                                    <rect x="47" y="46" width="9" height="6" rx="1" fill="#6C7AFF" opacity=".12"><animate attributeName="opacity" values=".08;.2;.08" dur="3s" repeatCount="indefinite"/></rect>
-                                    <rect x="64" y="46" width="9" height="6" rx="1" fill="#6C7AFF" opacity=".12"><animate attributeName="opacity" values=".08;.2;.08" dur="3s" repeatCount="indefinite"/></rect>
-                                    <text x="60" y="100" text-anchor="middle" fill="#6C7AFF" font-family="monospace" font-size="7" opacity=".6">&lt;/&gt;</text>
+                                    <circle cx="60" cy="60" r="58" fill="#12161E"/>
+                                    <polygon points="60,25 90,42 90,78 60,95 30,78 30,42" fill="none" stroke="url(#avGrad)" stroke-width="3" filter="url(#avGlow)">
+                                        <animateTransform attributeName="transform" type="rotate" from="0 60 60" to="360 60 60" dur="20s" repeatCount="indefinite" />
+                                    </polygon>
+                                    <polygon points="60,35 80,47 80,73 60,85 40,73 40,47" fill="none" stroke="#00E5FF" stroke-width="2" opacity="0.6">
+                                        <animateTransform attributeName="transform" type="rotate" from="360 60 60" to="0 60 60" dur="15s" repeatCount="indefinite" />
+                                    </polygon>
+                                    <circle cx="60" cy="60" r="16" fill="url(#avGrad)" filter="url(#avGlow)">
+                                        <animate attributeName="r" values="16; 18; 16" dur="3s" repeatCount="indefinite" />
+                                    </circle>
+                                    <text x="60" y="66" font-family="monospace" font-size="16" font-weight="900" text-anchor="middle" fill="#12161E">&lt;/&gt;</text>
                                 </svg>
                             </div>
                             <span class="avatar-particle p1">&lt;/&gt;</span>
@@ -360,9 +375,9 @@
                     <h2>Let's connect.</h2>
                 </div>
                 <div class="card-grid contact-grid reveal">
-                    <a class="glass-card contact-card" href="https://github.com/yourusername" target="_blank" rel="noreferrer"><div class="icon-box"><i class="fa-brands fa-github"></i></div><strong>GitHub</strong><p>View my code</p></a>
-                    <a class="glass-card contact-card" href="https://www.linkedin.com/in/yourusername" target="_blank" rel="noreferrer"><div class="icon-box"><i class="fa-brands fa-linkedin-in"></i></div><strong>LinkedIn</strong><p>Connect with me</p></a>
-                    <a class="glass-card contact-card" href="mailto:anishgate787@gmail.com"><div class="icon-box"><i class="fa-solid fa-envelope"></i></div><strong>Email</strong><p>anishgate787@gmail.com</p></a>
+                    <a class="glass-card contact-card" href="https://github.com/anishgate787-sys" target="_blank" rel="noreferrer"><div class="icon-box"><i class="fa-brands fa-github"></i></div><strong>GitHub</strong><p>anishgate787-sys</p></a>
+                    <a class="glass-card contact-card" href="https://www.linkedin.com/in/anish-gate-4bb771384" target="_blank" rel="noreferrer"><div class="icon-box"><i class="fa-brands fa-linkedin-in"></i></div><strong>LinkedIn</strong><p>Connect with me</p></a>
+                    <a class="glass-card contact-card" href="https://mail.google.com/mail/?view=cm&fs=1&to=anishgate787@gmail.com" target="_blank" rel="noreferrer"><div class="icon-box"><i class="fa-solid fa-envelope"></i></div><strong>Gmail</strong><p>anishgate787@gmail.com</p></a>
                 </div>
             </div>
         </section>
@@ -449,7 +464,7 @@
         function renderNotes(sem){
             const subs=notesData[sem]||[];
             nc.innerHTML=subs.map(s=>{
-                let links=`<a class="resource-link" href="#"><i class="fa-solid fa-file-alt"></i> Notes</a>
+                let links=`<a class="resource-link" href="sample_notes.pdf" download="sample_notes.pdf"><i class="fa-solid fa-download"></i> Download Notes</a>
                     <a class="resource-link" href="#"><i class="fa-solid fa-clipboard-list"></i> Assignments</a>
                     <a class="resource-link" href="#"><i class="fa-solid fa-scroll"></i> PYQ Papers</a>`;
                 if(s.hasLab) links+=`<a class="resource-link lab-link" href="#"><i class="fa-solid fa-flask"></i> Lab Solutions</a>`;
@@ -476,7 +491,7 @@
             if(!text){fbRes.hidden=false;fbRes.className='result-panel error';fbRes.innerHTML='<div class="result-title">Please write something first.</div>';return;}
             const subject=encodeURIComponent('Portfolio Feedback from '+name);
             const body=encodeURIComponent('Name: '+name+'\n\nFeedback:\n'+text);
-            window.open('mailto:anishgate787@gmail.com?subject='+subject+'&body='+body,'_blank');
+            window.open('https://mail.google.com/mail/?view=cm&fs=1&to=anishgate787@gmail.com&su='+subject+'&body='+body,'_blank');
             fbRes.hidden=false;fbRes.className='result-panel success';
             fbRes.innerHTML='<div class="result-title">🎉 Thank you! Your email app should open.</div>';
             document.getElementById('feedbackText').value='';
