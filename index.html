@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anish | Student Developer & Tool Builder</title>
+    <meta name="description" content="Anish's portfolio – information technology student and developer building practical tools for students.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+    <div class="game-chaser" id="gameChaser" aria-hidden="true" hidden>01</div>
+    <div class="game-overlay" id="gameOverlay" hidden>
+        <div class="game-over-card glass-card">
+            <h2>Debug Run Ended</h2>
+            <p>You survived <strong id="gameScore">0</strong> seconds</p>
+            <div class="button-row" style="justify-content:center;margin-top:1rem">
+                <button class="btn btn-primary" id="gameRestart"><i class="fa-solid fa-redo"></i> Again</button>
+                <button class="btn btn-secondary" id="gameClose"><i class="fa-solid fa-xmark"></i> Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══ HEADER ═══ -->
+    <header class="site-header">
+        <div class="container">
+            <nav class="nav-shell" aria-label="Primary">
+                <a href="#hero" class="brand">
+                    <span class="brand-mark inline-svg">
+                        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="40" stroke="currentColor" stroke-width="8" stroke-dasharray="14 10" stroke-linecap="round"/>
+                            <path d="M38 62 L50 38 L62 62" stroke="currentColor" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+                            <path d="M32 54 L68 54" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+                        </svg>
+                    </span>
+                    <span class="brand-text">anish<span class="accent-text" style="font-weight:900;">.dev</span></span>
+                </a>
+                <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+                <div class="nav-links">
+                    <a href="#projects">Projects</a>
+                    <a href="#about">About</a>
+                    <a href="#journey">Journey</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#notes">Notes</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#tools" class="nav-cta">Student Tools</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ═══ HERO ═══ -->
+        <section class="section hero-section" id="hero">
+            <div class="container hero-grid">
+                <article class="glass-card hero-copy reveal">
+                    <span class="section-pill"><i class="fa-solid fa-network-wired"></i> IT Student · Developer · Problem Solver</span>
+                    <h1>Information Technology student.<br><span class="accent-text">Builder by mindset.</span></h1>
+                    <p>I build practical student tools and full-stack projects, turning everyday problems into clean, useful software.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#tools"><i class="fa-solid fa-wrench"></i> Try Student Tools</a>
+                        <a class="btn btn-secondary" href="#projects"><i class="fa-solid fa-diagram-project"></i> See Projects</a>
+                    </div>
+                </article>
+                <aside class="glass-card hero-panel reveal">
+                    <div class="highlight-card"><div class="icon-box"><i class="fa-solid fa-toolbox"></i></div><div><strong>Practical utilities</strong><p>Every tool solves a real pain — attendance, PYQs, viva prep, tutoring.</p></div></div>
+                    <div class="highlight-card"><div class="icon-box"><i class="fa-solid fa-code-branch"></i></div><div><strong>IT-first path</strong><p>Learning software, data, networks, and backend systems through projects.</p></div></div>
+                    <div class="it-signal-row" aria-label="Information technology focus areas">
+                        <span><i class="fa-solid fa-server"></i> Backend</span>
+                        <span><i class="fa-solid fa-database"></i> Data</span>
+                        <span><i class="fa-solid fa-shield-halved"></i> Security</span>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-box"><strong>4</strong><span>Student tools</span></div>
+                        <div class="stat-box"><strong>3+</strong><span>Projects built</span></div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ═══ PROJECTS ═══ -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-pill"><i class="fa-solid fa-layer-group"></i> Projects</span>
+                    <h2>Things I've built.</h2>
+                </div>
+
+                <!-- Hero project -->
+                <article class="glass-card featured-project reveal">
+                    <div class="featured-badge"><i class="fa-solid fa-star"></i> Featured Project</div>
+                    <div class="featured-inner">
+                        <div class="featured-icon-wrap"><div class="icon-box icon-box-lg"><i class="fa-solid fa-wallet"></i></div></div>
+                        <div class="featured-body">
+                            <h3>Pocket Expense Analyzer</h3>
+                            <p class="featured-tagline">A system that automatically extracts and organizes financial transaction data from SMS messages, converting unstructured data into structured expense records.</p>
+                            <div class="tech-badge-row">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">Flask</span>
+                                <span class="tech-badge">SQL</span>
+                            </div>
+                            <p class="featured-desc">Detects transaction-related SMS, parses and extracts relevant financial data, and stores organized expenses for easy tracking — all in one clean interface.</p>
+                            <div class="learned-box">
+                                <strong><i class="fa-solid fa-lightbulb"></i> What I learned</strong>
+                                <p>Backend development with Flask, working with SQL databases, parsing unstructured text data, and building practical tools that solve daily problems.</p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Other projects -->
+                <div class="card-grid projects-grid">
+                    <article class="glass-card project-card reveal">
+                        <div class="icon-box"><i class="fa-solid fa-table-cells"></i></div>
+                        <h3>Matrix Calculator</h3>
+                        <p class="project-type">C Console Application</p>
+                        <p>Console program for matrix addition, subtraction, multiplication, and determinant. Built using pointers and dynamic memory.</p>
+                        <div class="tech-badge-row"><span class="tech-badge">C</span><span class="tech-badge">Pointers</span><span class="tech-badge">Dynamic Memory</span></div>
+                    </article>
+                    <article class="glass-card project-card reveal">
+                        <div class="icon-box"><i class="fa-solid fa-hand-scissors"></i></div>
+                        <h3>Rock Paper Scissors</h3>
+                        <p class="project-type">C Console Game</p>
+                        <p>Classic RPS in the terminal — player vs computer with randomized moves and score tracking. My first fun project in C.</p>
+                        <div class="tech-badge-row"><span class="tech-badge">C</span><span class="tech-badge">Random</span><span class="tech-badge">Loops</span></div>
+                    </article>
+                    <article class="glass-card project-card reveal">
+                        <div class="icon-box"><i class="fa-solid fa-globe"></i></div>
+                        <h3>This Portfolio</h3>
+                        <p class="project-type">Full-stack Web App</p>
+                        <p>Psychology-driven, glassmorphic UI with micro-interactions. Ships four live student tools powered by a Node.js backend.</p>
+                        <div class="tech-badge-row"><span class="tech-badge">HTML/CSS</span><span class="tech-badge">JS</span><span class="tech-badge">Node.js</span><span class="tech-badge">Express</span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ ABOUT ═══ -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-pill"><i class="fa-solid fa-user"></i> About Me</span>
+                    <h2>Who I am & what I'm working on.</h2>
+                </div>
+                <div class="about-layout">
+                    <div class="about-sidebar reveal">
+                        <!-- Animated avatar -->
+                        <div class="avatar-wrap">
+                            <div class="avatar-ring"></div>
+                            <div class="avatar-bg">
+                                <svg viewBox="0 0 120 120" class="avatar-svg" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="avGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#FF6B35" />
+                                            <stop offset="100%" stop-color="#00E5FF" />
+                                        </linearGradient>
+                                        <filter id="avGlow" x="-20%" y="-20%" width="140%" height="140%">
+                                            <feGaussianBlur stdDeviation="4" result="blur" />
+                                            <feMerge>
+                                                <feMergeNode in="blur" />
+                                                <feMergeNode in="SourceGraphic" />
+                                            </feMerge>
+                                        </filter>
+                                    </defs>
+                                    <circle cx="60" cy="60" r="58" fill="#12161E"/>
+                                    <polygon points="60,25 90,42 90,78 60,95 30,78 30,42" fill="none" stroke="url(#avGrad)" stroke-width="3" filter="url(#avGlow)">
+                                        <animateTransform attributeName="transform" type="rotate" from="0 60 60" to="360 60 60" dur="20s" repeatCount="indefinite" />
+                                    </polygon>
+                                    <polygon points="60,35 80,47 80,73 60,85 40,73 40,47" fill="none" stroke="#00E5FF" stroke-width="2" opacity="0.6">
+                                        <animateTransform attributeName="transform" type="rotate" from="360 60 60" to="0 60 60" dur="15s" repeatCount="indefinite" />
+                                    </polygon>
+                                    <circle cx="60" cy="60" r="16" fill="url(#avGrad)" filter="url(#avGlow)">
+                                        <animate attributeName="r" values="16; 18; 16" dur="3s" repeatCount="indefinite" />
+                                    </circle>
+                                    <text x="60" y="66" font-family="monospace" font-size="16" font-weight="900" text-anchor="middle" fill="#12161E">&lt;/&gt;</text>
+                                </svg>
+                            </div>
+                            <span class="avatar-particle p1">&lt;/&gt;</span>
+                            <span class="avatar-particle p2">{ }</span>
+                            <span class="avatar-particle p3">🐍</span>
+                            <span class="avatar-particle p4">⚡</span>
+                        </div>
+                    </div>
+                    <div class="about-body reveal">
+                        <div class="glass-card about-card">
+                            <p>I'm an <strong>Information Technology student</strong> at Indira College, Pune, focused on building useful software and strengthening my fundamentals in programming, data, and backend development.</p>
+                            <p>I'm an active member of <strong>Codverse</strong>, our college coding club, where I build projects and learn alongside fellow coders. I focus on practical tools that solve real problems students face every day — from expense tracking to exam preparation.</p>
+                        </div>
+                        <div class="glass-card about-learning">
+                            <h3><i class="fa-solid fa-rocket"></i> Currently Learning</h3>
+                            <ul class="learning-list">
+                                <li><i class="fa-solid fa-flask"></i> Backend development using Flask and Node.js</li>
+                                <li><i class="fa-solid fa-database"></i> Working with databases and SQL</li>
+                                <li><i class="fa-solid fa-network-wired"></i> Information technology fundamentals and systems thinking</li>
+                                <li><i class="fa-solid fa-puzzle-piece"></i> Improving problem-solving and programming fundamentals</li>
+                                <li><i class="fa-solid fa-terminal"></i> Building real-world projects to strengthen practical skills</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ TIMELINE ═══ -->
+        <section class="section" id="journey">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-pill"><i class="fa-solid fa-road"></i> My Journey</span>
+                    <h2>Education, skills, and project milestones.</h2>
+                </div>
+                <div class="timeline reveal">
+                    <div class="timeline-line"></div>
+
+                    <div class="timeline-item" data-color="blue">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-year-tag"><i class="fa-solid fa-school"></i> 2014 - 2020</span>
+                            <h4>Academic Foundation</h4>
+                            <p class="timeline-place">Dr. B.R. Ambedkar School & Rupamat High School, Padoli</p>
+                            <p>Completed school education with strong academic discipline and consistent curiosity for problem solving.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-color="green">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-year-tag"><i class="fa-solid fa-magnifying-glass-chart"></i> 2021 - 2023</span>
+                            <h4>Technology Exposure</h4>
+                            <p class="timeline-place">Fergusson College, Pune</p>
+                            <p>Studied in a competitive academic environment and developed a clear interest in technology, programming, and applied computing.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-color="gold">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-year-tag"><i class="fa-solid fa-code"></i> 2023</span>
+                            <h4>Programming Start</h4>
+                            <p class="timeline-place">Independent learning</p>
+                            <p>Started building programming fundamentals through C, logic building, and small console-based applications.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-color="red">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-year-tag"><i class="fa-solid fa-diagram-project"></i> 2024</span>
+                            <h4>Project Practice</h4>
+                            <p class="timeline-place">Core programming</p>
+                            <p>Built stronger fundamentals through practical exercises, algorithms, and project-based learning.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-color="orange">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-year-tag"><i class="fa-solid fa-graduation-cap"></i> 2025</span>
+                            <h4>Information Technology</h4>
+                            <p class="timeline-place">Indira College of Engineering, Pune</p>
+                            <p>Moved into <strong>Information Technology</strong> and aligned academics with software development, data, and system fundamentals.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-color="purple">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-year-tag"><i class="fa-solid fa-users-gear"></i> 2026</span>
+                            <h4>Codverse and Builds</h4>
+                            <p class="timeline-place">Codverse Coding Club</p>
+                            <p>Joined <strong>Codverse</strong> and built practical projects including Pocket Expense Analyzer, Matrix Calculator, and this portfolio.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item" data-color="accent">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-year-tag"><i class="fa-solid fa-bolt"></i> Current</span>
+                            <h4>Building for Impact</h4>
+                            <p class="timeline-place">Present</p>
+                            <p>Learning Flask, SQL, Node.js, and AI-assisted tooling while building student-first products with clear use cases.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ SKILLS ═══ -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-pill"><i class="fa-solid fa-code"></i> Skills</span>
+                    <h2>What I work with.</h2>
+                </div>
+                <div class="skill-badges glass-card reveal">
+                    <span><i class="fa-solid fa-c"></i> C Programming</span>
+                    <span><i class="fa-brands fa-python"></i> Python (Basics)</span>
+                    <span><i class="fa-brands fa-html5"></i> HTML5 &amp; CSS3</span>
+                    <span><i class="fa-brands fa-js"></i> JavaScript (Basics)</span>
+                    <span><i class="fa-solid fa-server"></i> Node.js &amp; Express</span>
+                    <span><i class="fa-solid fa-database"></i> SQL &amp; Databases</span>
+                    <span><i class="fa-solid fa-network-wired"></i> IT Fundamentals</span>
+                    <span><i class="fa-solid fa-microchip"></i> 8085 Microprocessor (Basics)</span>
+                    <span><i class="fa-brands fa-git-alt"></i> Git &amp; GitHub (Basic usage)</span>
+                    <span><i class="fa-solid fa-puzzle-piece"></i> Problem Solving &amp; Logic Building</span>
+                    <span><i class="fa-solid fa-wand-magic-sparkles"></i> Prompt Engineering</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ STUDENT TOOLS (PRESERVED IDs) ═══ -->
+        <section class="section" id="tools">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-pill"><i class="fa-solid fa-toolbox"></i> Student Tools</span>
+                    <h2>Utilities built for first-year engineering students.</h2>
+                    <p>Attendance planning runs in the browser. PYQ analysis, viva generation, and tutoring use an AI backend.</p>
+                </div>
+                <div class="tool-grid">
+                    <article class="glass-card tool-card reveal">
+                        <div class="tool-head"><div class="icon-box"><i class="fa-solid fa-calendar-check"></i></div><div><h3>Attendance + Bunk Planner</h3><p>Paste subject-wise attendance like <code>CFT - 11/19</code>, then check your percentage, safe bunks, and recovery.</p></div></div>
+                        <label class="field-label" for="attendanceInput">Attendance data</label>
+                        <textarea id="attendanceInput" placeholder="CFT - 11/19&#10;MC - 10/13&#10;OS - 18/22"></textarea>
+                        <label class="field-label" for="attendanceFutureMiss">Planned extra bunks (optional)</label>
+                        <input id="attendanceFutureMiss" type="number" min="0" step="1" placeholder="Example: 5">
+                        <div class="button-row"><button class="btn btn-primary" id="attendanceAnalyze" type="button">Calculate</button><button class="btn btn-secondary" id="attendanceReset" type="button">Reset</button></div>
+                        <div class="result-panel" id="attendanceResult" hidden aria-live="polite"></div>
+                    </article>
+                    <article class="glass-card tool-card reveal">
+                        <div class="tool-head"><div class="icon-box"><i class="fa-solid fa-file-lines"></i></div><div><h3>PYQ Analyzer</h3><p>Paste questions or upload a <code>.txt</code> file to find recurring topics and high-weight questions.</p></div></div>
+                        <label class="field-label" for="pyqInput">Previous year questions</label>
+                        <textarea id="pyqInput" placeholder="Paste previous year questions here..."></textarea>
+                        <label class="field-label" for="pyqFile">Load <code>.txt</code> file</label>
+                        <input id="pyqFile" type="file" accept=".txt,text/plain">
+                        <div class="button-row"><button class="btn btn-primary" id="pyqAnalyze" type="button">Analyze with AI</button><button class="btn btn-secondary" id="pyqReset" type="button">Reset</button></div>
+                        <div class="result-panel" id="pyqResult" hidden aria-live="polite"></div>
+                    </article>
+                    <article class="glass-card tool-card reveal">
+                        <div class="tool-head"><div class="icon-box"><i class="fa-solid fa-circle-question"></i></div><div><h3>Viva Question Generator</h3><p>Choose a subject and topic, then generate viva questions with answer cues.</p></div></div>
+                        <label class="field-label" for="vivaSubject">Subject</label>
+                        <select id="vivaSubject"></select>
+                        <label class="field-label" for="vivaTopic">Topic</label>
+                        <select id="vivaTopic"></select>
+                        <div class="button-row"><button class="btn btn-primary" id="vivaGenerate" type="button">Generate Viva Questions</button><button class="btn btn-secondary" id="vivaReset" type="button">Reset</button></div>
+                        <div class="result-panel" id="vivaResult" hidden aria-live="polite"></div>
+                    </article>
+                    <article class="glass-card tool-card tutor-card reveal">
+                        <div class="tool-head"><div class="icon-box"><i class="fa-solid fa-robot"></i></div><div><h3>Smart Tutor</h3><p>Ask anything about first-year engineering concepts and get a syllabus-aware answer.</p></div></div>
+                        <label class="field-label" for="tutorQuestion">Your doubt</label>
+                        <input id="tutorQuestion" type="text" placeholder="Example: What is the difference between stack and heap memory?">
+                        <div class="button-row"><button class="btn btn-primary" id="tutorAsk" type="button">Ask AI Tutor</button><button class="btn btn-secondary" id="tutorReset" type="button">Clear</button></div>
+                        <div class="result-panel" id="tutorResult" hidden aria-live="polite"></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ NOTES ═══ -->
+        <section class="section" id="notes">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-pill"><i class="fa-solid fa-book-bookmark"></i> Study Resources</span>
+                    <h2>First-year notes, assignments, PYQs &amp; lab solutions.</h2>
+                    <p>Search by subject, resource type, unit, division, or paper set.</p>
+                </div>
+                <div class="resource-library reveal">
+                    <div class="notes-tabs" role="tablist" aria-label="Semester filter">
+                        <button class="notes-tab active" data-sem="1" type="button"><i class="fa-solid fa-1"></i> Semester 1</button>
+                        <button class="notes-tab" data-sem="2" type="button"><i class="fa-solid fa-2"></i> Semester 2</button>
+                    </div>
+                    <div class="resource-filters">
+                        <label class="field-label" for="resourceSearch">Search resources</label>
+                        <input id="resourceSearch" type="text" placeholder="Search notes, QB, PYQ, unit, subject...">
+                        <label class="field-label" for="resourceSubject">Subject</label>
+                        <select id="resourceSubject"></select>
+                        <label class="field-label" for="resourceType">Type</label>
+                        <select id="resourceType">
+                            <option value="">All types</option>
+                            <option value="notes">Notes</option>
+                            <option value="qb">Question Bank</option>
+                            <option value="pyq">PYQ Papers</option>
+                            <option value="practical">Practicals</option>
+                            <option value="assignment">Assignments</option>
+                        </select>
+                        <label class="field-label" for="resourceUnit">Unit / paper</label>
+                        <select id="resourceUnit"></select>
+                    </div>
+                    <div class="resource-summary" id="resourceSummary" aria-live="polite"></div>
+                    <div class="notes-grid" id="notesContainer"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ CONTACT ═══ -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-pill"><i class="fa-solid fa-paper-plane"></i> Contact</span>
+                    <h2>Let's connect.</h2>
+                </div>
+                <div class="card-grid contact-grid reveal">
+                    <a class="glass-card contact-card" href="https://github.com/anishgate787-sys" target="_blank" rel="noreferrer"><div class="icon-box"><i class="fa-brands fa-github"></i></div><strong>GitHub</strong><p>anishgate787-sys</p></a>
+                    <a class="glass-card contact-card" href="https://www.linkedin.com/in/anish-gate-4bb771384" target="_blank" rel="noreferrer"><div class="icon-box"><i class="fa-brands fa-linkedin-in"></i></div><strong>LinkedIn</strong><p>Connect with me</p></a>
+                    <a class="glass-card contact-card" href="https://mail.google.com/mail/?view=cm&fs=1&to=anishgate787@gmail.com" target="_blank" rel="noreferrer"><div class="icon-box"><i class="fa-solid fa-envelope"></i></div><strong>Gmail</strong><p>anishgate787@gmail.com</p></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ═══ FEEDBACK ═══ -->
+        <section class="section" id="feedback">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-pill"><i class="fa-solid fa-comment-dots"></i> Feedback</span>
+                    <h2>Help me improve this.</h2>
+                    <p>Bug reports, feature ideas, suggestions — all welcome.</p>
+                </div>
+                <div class="glass-card feedback-card reveal">
+                    <label class="field-label" for="feedbackName">Your name (optional)</label>
+                    <input id="feedbackName" type="text" placeholder="Anonymous is fine">
+                    <label class="field-label" for="feedbackText">Your feedback</label>
+                    <textarea id="feedbackText" placeholder="What do you think? Suggestions, bugs, ideas..."></textarea>
+                    <div class="button-row">
+                        <button class="btn btn-primary" id="feedbackSubmit" type="button"><i class="fa-solid fa-paper-plane"></i> Send Feedback</button>
+                    </div>
+                    <div class="result-panel" id="feedbackResult" hidden aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <button class="game-trigger" id="gameBtn" title="Secret debug run"><i class="fa-solid fa-terminal"></i></button>
+
+    <footer class="site-footer">
+        <div class="container"><p>Built by <strong>Anish</strong> · Student-first design</p></div>
+    </footer>
+
+    <script src="first-year-syllabus.js"></script>
+    <script src="resources-catalog.js"></script>
+    <script src="script.js"></script>
+    <script>
+    (function(){
+        /* ── Cursor glow ── */
+        const glow=document.getElementById('cursorGlow');
+        let mx=-300,my=-300;
+        if(glow&&!window.matchMedia('(pointer:coarse)').matches){
+            document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY});
+            document.querySelectorAll('button,a,.glass-card,input,select,textarea').forEach(el=>{
+                el.addEventListener('mouseenter',()=>glow.classList.add('glow-active'));
+                el.addEventListener('mouseleave',()=>glow.classList.remove('glow-active'));
+            });
+            (function t(){glow.style.left=mx+'px';glow.style.top=my+'px';requestAnimationFrame(t)})();
+        }
+
+        /* ── Cursor chase game ── */
+        const gameBtn=document.getElementById('gameBtn'),chaser=document.getElementById('gameChaser'),
+              overlay=document.getElementById('gameOverlay'),scoreEl=document.getElementById('gameScore'),
+              restartBtn=document.getElementById('gameRestart'),closeBtn=document.getElementById('gameClose');
+        let gameActive=false,cX=0,cY=0,speed=1.2,startTime=0,raf;
+        function startGame(){gameActive=true;speed=1.2;startTime=Date.now();cX=Math.random()*innerWidth;cY=Math.random()*innerHeight;chaser.hidden=false;overlay.hidden=true;if(glow)glow.style.display='none';runG();}
+        function runG(){if(!gameActive)return;const dx=mx-cX,dy=my-cY,d=Math.sqrt(dx*dx+dy*dy);if(d<25){endG();return;}cX+=(dx/d)*speed;cY+=(dy/d)*speed;speed+=.004;chaser.style.transform=`translate(${cX-14}px,${cY-14}px)`;raf=requestAnimationFrame(runG);}
+        function endG(){gameActive=false;cancelAnimationFrame(raf);chaser.hidden=true;scoreEl.textContent=((Date.now()-startTime)/1000).toFixed(1);overlay.hidden=false;if(glow)glow.style.display='';}
+        if(gameBtn)gameBtn.addEventListener('click',startGame);
+        if(restartBtn)restartBtn.addEventListener('click',startGame);
+        if(closeBtn)closeBtn.addEventListener('click',()=>{overlay.hidden=true});
+
+        /* ── Notes builder ── */
+        const notesData={
+            '1':[
+                {name:'Basic Electrical Engineering',emoji:'⚡',hasLab:true},
+                {name:'Engineering Physics',emoji:'🔬',hasLab:true},
+                {name:'Linear Algebra and Univariate Calculus',emoji:'📐',hasLab:false},
+                {name:'Basic Civil and Engineering Mechanics',emoji:'🏗️',hasLab:false},
+                {name:'Introduction to C Programming',emoji:'💻',hasLab:true},
+                {name:'Technology Enhancement (Skill)',emoji:'🛠️',hasLab:false},
+                {name:'Professional Communication',emoji:'🗣️',hasLab:false}
+            ],
+            '2':[
+                {name:'Introduction to Python Programming',emoji:'🐍',hasLab:true},
+                {name:'Engineering Mathematics II',emoji:'📊',hasLab:false},
+                {name:'Basic Electronics Engineering',emoji:'🔌',hasLab:true},
+                {name:'Engineering Graphics & Design Thinking',emoji:'📏',hasLab:false},
+                {name:'Model Making & Fabrication Workshop',emoji:'🔧',hasLab:true},
+                {name:'Chemistry for Technology',emoji:'🧪',hasLab:true},
+                {name:'Environmental Studies',emoji:'🌍',hasLab:false}
+            ]
+        };
+        const nc=document.getElementById('notesContainer');
+        function renderNotes(sem){
+            const subs=notesData[sem]||[];
+            nc.innerHTML=subs.map(s=>{
+                let links=`<a class="resource-link" href="sample_notes.pdf" download="sample_notes.pdf"><i class="fa-solid fa-download"></i> Download Notes</a>
+                    <a class="resource-link" href="#"><i class="fa-solid fa-clipboard-list"></i> Assignments</a>
+                    <a class="resource-link" href="#"><i class="fa-solid fa-scroll"></i> PYQ Papers</a>`;
+                if(s.hasLab) links+=`<a class="resource-link lab-link" href="#"><i class="fa-solid fa-flask"></i> Lab Solutions</a>`;
+                return `<div class="glass-card notes-card">
+                    <div class="notes-card-head"><span class="notes-emoji">${s.emoji}</span><div><strong>${s.name}</strong>${s.hasLab?'<span class="kind-badge">has lab</span>':''}</div></div>
+                    <div class="resource-links">${links}</div>
+                </div>`;
+            }).join('');
+        }
+        document.querySelectorAll('.notes-tab').forEach(t=>{
+            t.addEventListener('click',()=>{
+                document.querySelectorAll('.notes-tab').forEach(b=>b.classList.remove('active'));
+                t.classList.add('active');
+                renderNotes(t.dataset.sem);
+            });
+        });
+        renderNotes('1');
+
+        /* ── Feedback ── */
+        const fbBtn=document.getElementById('feedbackSubmit'),fbRes=document.getElementById('feedbackResult');
+        if(fbBtn) fbBtn.addEventListener('click',()=>{
+            const name=document.getElementById('feedbackName')?.value?.trim()||'Anonymous';
+            const text=document.getElementById('feedbackText')?.value?.trim();
+            if(!text){fbRes.hidden=false;fbRes.className='result-panel error';fbRes.innerHTML='<div class="result-title">Please write something first.</div>';return;}
+            const subject=encodeURIComponent('Portfolio Feedback from '+name);
+            const body=encodeURIComponent('Name: '+name+'\n\nFeedback:\n'+text);
+            window.open('https://mail.google.com/mail/?view=cm&fs=1&to=anishgate787@gmail.com&su='+subject+'&body='+body,'_blank');
+            fbRes.hidden=false;fbRes.className='result-panel success';
+            fbRes.innerHTML='<div class="result-title">🎉 Thank you! Your email app should open.</div>';
+            document.getElementById('feedbackText').value='';
+        });
+    })();
+    </script>
+    <script src="resources-ui.js"></script>
+</body>
+</html>
